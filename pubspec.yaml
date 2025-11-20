@@ -1,0 +1,42 @@
+name: clean_architecture_bloc_pattern
+description: "A new Flutter project."
+publish_to: 'none'
+version: 0.1.0
+
+environment:
+  sdk: ^3.9.2
+
+dependencies:
+  bloc: ^9.1.0
+  dart_mappable: ^4.6.1
+  dartz: ^0.10.1
+  equatable: ^2.0.7
+  flutter:
+    sdk: flutter
+  flutter_bloc: ^9.1.1
+  flutter_dotenv: ^6.0.0
+  gap: ^3.0.1
+  get_it: ^9.0.5
+  get_storage: ^2.1.1
+  go_router: ^17.0.0
+  image_picker: ^1.2.1
+  injectable: ^2.6.0
+  injectable_generator: ^2.9.1
+  multiple_result: ^5.2.0
+  pinput: ^5.0.2
+  supabase_flutter: ^2.10.3
+  uuid: ^4.5.2
+  cached_network_image: ^3.4.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  build_runner: ^2.10.3
+  dart_mappable_builder: ^4.6.1
+
+flutter:
+  uses-material-design: true
+  assets:
+    - .env
+    - assets/images/
